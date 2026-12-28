@@ -2,7 +2,7 @@
 
 Companion programs for *Data, Uncertainty and Error Analysis* at UCLA.
 
-[Download the course code](https://github.com/lsbouchard/Chem114/archive/refs/heads/main.zip)
+[Download the course code and practice data](https://github.com/lsbouchard/Chem114/archive/refs/heads/main.zip)
 
 Extract the ZIP before running a program. The chapter number in each folder matches the 33-chapter textbook. Keep the folder structure intact so programs can find their functions and data.
 
@@ -19,4 +19,4 @@ Open [MATLAB](MATLAB/) as the current folder. Run `check114` to check which opti
 
 ## Laboratory exercises
 
-All station exercises, including those assigned in earlier chapters, use [Chapter 32](MATLAB/ch32_matlab/README.txt). For example, run `benchS8a` for exercise S8a. Some exercises need practice data from the instructor’s companion archive. Copy the data files into the corresponding station directories before running those exercises. C6 is a retired experiment retained for optional data analysis. Follow your current laboratory guide for experimental instructions.
+All station exercises, including those assigned in earlier chapters, use [Chapter 32](MATLAB/ch32_matlab/README.txt). For example, run `benchS8a` for exercise S8a. The practice data include archived measurements and simulations. C6 is a retired experiment retained for optional data analysis. Follow your current laboratory guide for experimental instructions.
