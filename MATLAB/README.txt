@@ -1,7 +1,7 @@
 UCLA Chem 114    |    MATLAB laboratories
 
 Extract the complete folder. Start MATLAB and set the Current Folder to
-the extracted directory. Run check114. Run verify_labs to exercise the seven new laboratories without opening figures. The preface lists the seven
+the folder containing check114.m (MATLAB in the GitHub ZIP). Run check114. Run verify_labs to exercise the seven new laboratories without opening figures. The preface lists the seven
 toolboxes used by optional examples and comparisons. Use MATLAB R2026a
 or later for the complete set. Base MATLAB runs the core experiments.
 
