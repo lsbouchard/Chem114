@@ -161,7 +161,7 @@ These examples require base MATLAB. No network or instrument is used.
 Select a station by its guide ID, e.g. d = station114('S8');
 Run benchS8a, benchS8b or benchS8c for the three textbook problems.
 Eleven lab stations and the optional C6 data study use this convention.
-C6 is retired. Use its archived simulation only. The folders in data/<ID>
+The C6 exercises use simulated mass readings. The folders in data/<ID>
 contain the practice files for the textbook calculations.
 
 The HCl and DCl arrays, the 10 mV/s CV export and the T9 gas records

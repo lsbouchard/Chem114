@@ -25,4 +25,4 @@ Open [MATLAB](MATLAB/) as the current folder. Run `check114` to check which opti
 
 ## Laboratory exercises
 
-Find every station exercise under Chapter 32 in [MATLAB](MATLAB/ch32_matlab/) or [Python](Python/ch32_python/), even when it is assigned in an earlier chapter. For example, run `benchS8a` for exercise S8a. The practice data include archived measurements and simulations. C6 is a retired experiment retained for optional data analysis. Follow your current laboratory guide for experimental instructions.
+Find every station exercise under Chapter 32 in [MATLAB](MATLAB/ch32_matlab/) or [Python](Python/ch32_python/), even when it is assigned in an earlier chapter. For example, run `benchS8a` for exercise S8a. The practice data include archived measurements and simulations. The optional C6 exercises use simulated copper oxidation data. Follow your current laboratory guide for experimental instructions.
