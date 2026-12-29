@@ -1,4 +1,4 @@
-"""Optional copper data study. Fit initial film age and signed mass gain."""
+"""Parabolic oxidation of copper. Fit initial film age and signed mass gain."""
 
 import numpy as np
 from types import SimpleNamespace as Result

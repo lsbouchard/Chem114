@@ -1,4 +1,4 @@
-CHEMISTRY 114    /    THE ELEVEN LABS AND THE OPTIONAL C6 DATA SET
+CHEMISTRY 114    /    LABORATORY DATA AND ANALYSIS
 
 Extract the entire archive. Open ch32_matlab as the current folder if
 using the full-book archive. Use a fresh MATLAB workspace. Run
@@ -8,7 +8,7 @@ These examples require base MATLAB. No network or instrument is used.
 
 Select a station by its guide ID, e.g. d = station114('S8');
 Run benchS8a, benchS8b or benchS8c for the three textbook problems.
-Eleven lab stations and the optional C6 data study use this convention.
+Use this naming convention for all bench exercises.
 The C6 exercises use simulated mass readings. The folders in data/<ID>
 contain the practice files for the textbook calculations.
 

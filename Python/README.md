@@ -41,7 +41,7 @@ For the voltage example, predict which interval will contain a single new readin
 
 ## Laboratory data
 
-Run `python ch32_python/benchS8a.py` to calculate the uncertainty in the midpoint and separation of two resonances. The scripts locate the supplied measurements relative to their own files. The [data notes](../MATLAB/ch32_matlab/README.txt) distinguish simulated and archived observations. C6 is optional.
+Run `python ch32_python/benchS8a.py` to calculate the uncertainty in the midpoint and separation of two resonances. The scripts locate the supplied measurements relative to their own files. The [data notes](../MATLAB/ch32_matlab/README.txt) distinguish simulated and archived observations.
 
 Three commands check the signal and Monte Carlo examples, the 36 station exercises, and the report calculations.
 
