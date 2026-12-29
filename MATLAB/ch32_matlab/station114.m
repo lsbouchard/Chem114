@@ -2,8 +2,8 @@ function d=station114(id)
 % Use the packaged practice measurements. No instrument connection.
 % S2 HCl, CV cycle and T9 helium are archived. Other inputs are simulated.
 root=fullfile(fileparts(mfilename('fullpath')),'data',id);
-assert(isfolder(root),'Choose one of the twelve station IDs.')
-old=path; cleanup=onCleanup(@()path(old)); addpath(root,'-begin');
+assert(strcmp(id,'S7') || isfolder(root),'Choose one of the thirteen station IDs.')
+old=path; cleanup=onCleanup(@()path(old)); if isfolder(root), addpath(root,'-begin'); end
 getcsv=@(s,n) dlmread(fullfile(root,[s '.csv']),',',n,0);
 d=struct();
 switch id
@@ -66,6 +66,11 @@ case 'S6'
  S=getcsv('demo_DMB',0);P=getcsv('demo_DMB_prep',0);
  d=s6reduce(S,P,[425 525],430,11.6);d.spectra=S;
  d.other=s6reduce(getcsv('demo_Nap',0),getcsv('demo_Nap_prep',0),[425 525],430,11.6);
+case 'S7'
+ % Analytic teaching examples, time in microseconds.
+ d.R=1.020; d.rel=.005; d.rho=.8;
+ d.y=[-9 -5 -3]; d.h=.5;  % milli-absorbance units
+ d.tau=[.5 1]; d.u=[.02 .04]; d.corr=.5; % air, nitrogen
 case 'S8'
  d=s8fit(fullfile(root,'demo_T.csv'),[2866 2874],false);
  d.B=s8fit(fullfile(root,'demo_B.csv'),[2852 2863 2877 2888],false);

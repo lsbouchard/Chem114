@@ -4,7 +4,7 @@ from importlib import import_module
 
 
 def main():
-    for station in "C4 C5 C6 CV S2 S3 S4 S6 S8 T4 T9 T10".split():
+    for station in "C4 C5 C6 CV S2 S3 S4 S6 S7 S8 T4 T9 T10".split():
         for part in "abc":
             name = "bench" + station + part
             print(name)

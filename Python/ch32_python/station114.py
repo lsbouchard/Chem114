@@ -116,6 +116,10 @@ def station114(code):
         d.other = s6reduce(
             read("demo_Nap"), read("demo_Nap_prep"), [425, 525], 430, 11.6
         )
+    elif code == "S7":
+        d.R, d.rel, d.rho = 1.020, .005, .8
+        d.y, d.h = np.array([-9., -5., -3.]), .5
+        d.tau, d.u, d.corr = np.array([.5, 1.]), np.array([.02, .04]), .5
     elif code == "S8":
         d = s8fit(root / "demo_T.csv", [2866, 2874], False)
         d.B = s8fit(root / "demo_B.csv", [2852, 2863, 2877, 2888], False)

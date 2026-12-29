@@ -355,6 +355,9 @@ Choose a file to read it on GitHub. To run examples, [download and extract the c
 | [benchS6a.m](MATLAB/ch32_matlab/benchS6a.m) | [benchS6a.py](Python/ch32_python/benchS6a.py) |
 | [benchS6b.m](MATLAB/ch32_matlab/benchS6b.m) | [benchS6b.py](Python/ch32_python/benchS6b.py) |
 | [benchS6c.m](MATLAB/ch32_matlab/benchS6c.m) | [benchS6c.py](Python/ch32_python/benchS6c.py) |
+| [benchS7a.m](MATLAB/ch32_matlab/benchS7a.m) | [benchS7a.py](Python/ch32_python/benchS7a.py) |
+| [benchS7b.m](MATLAB/ch32_matlab/benchS7b.m) | [benchS7b.py](Python/ch32_python/benchS7b.py) |
+| [benchS7c.m](MATLAB/ch32_matlab/benchS7c.m) | [benchS7c.py](Python/ch32_python/benchS7c.py) |
 | [benchS8a.m](MATLAB/ch32_matlab/benchS8a.m) | [benchS8a.py](Python/ch32_python/benchS8a.py) |
 | [benchS8b.m](MATLAB/ch32_matlab/benchS8b.m) | [benchS8b.py](Python/ch32_python/benchS8b.py) |
 | [benchS8c.m](MATLAB/ch32_matlab/benchS8c.m) | [benchS8c.py](Python/ch32_python/benchS8c.py) |

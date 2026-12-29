@@ -23,6 +23,12 @@ def main():
     assert abs(station114("S3").fit[2] - 1.3981) < 0.0001
     assert abs(station114("S4").mu - 5.903) < 0.001
     assert abs(station114("S6").area.kq / 1e9 - 9.159) < 0.002
+    d = station114("S7")
+    assert np.isclose(-np.log10(d.R), -.00860017)
+    r = np.diff(d.y)
+    assert np.isclose(-d.h / np.log(r[1]/r[0]), .72134752)
+    s = d.u / d.tau**2
+    assert np.isclose(s@s - 2*d.corr*np.prod(s), .0048)
     d = station114("S8")
     H = np.array([[0.5, 0.5], [-1, 1]])
     assert np.linalg.norm(d.pairCov - H @ d.centerCov @ H.T) < 1e-9

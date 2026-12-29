@@ -6,7 +6,7 @@ Companion programs for *Data, Uncertainty and Error Analysis* at UCLA.
 
 Extract the ZIP before running a program. The chapter number in each folder matches the 33-chapter textbook. Keep the folder structure intact so programs can find their functions and data.
 
-[Browse all 181 MATLAB and Python pairs](CODE.md) · [MATLAB](MATLAB/) · [Python setup](Python/README.md)
+[Browse all 184 MATLAB and Python pairs](CODE.md) · [MATLAB](MATLAB/) · [Python setup](Python/README.md)
 
 ## Python
 

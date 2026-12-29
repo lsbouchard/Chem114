@@ -11,6 +11,10 @@ a=station114('S2');assert(abs(a.cubic.B-10.59263)<.00001 && a.F>3500)
 a=station114('S3');assert(abs(a.fit(3)-1.3981)<.0001)
 a=station114('S4');assert(abs(a.mu-5.903)<.001)
 a=station114('S6'); assert(abs(a.area.kq/1e9-9.159)<.002)
+a=station114('S7');
+assert(abs(-log10(a.R)+.00860017)<1e-7)
+r=diff(a.y); assert(abs(-a.h/log(r(2)/r(1))-.72134752)<1e-7)
+s=a.u./a.tau.^2; assert(abs(sum(s.^2)-2*a.corr*prod(s)-.0048)<1e-10)
 a=station114('S8'); H=[.5 .5;-1 1];
 assert(norm(a.pairCov-H*a.centerCov*H')<1e-9)
 a=station114('T4'); assert(max(abs(a.mu(:,1)-[1.510;2.485;1.630]))<.001)
